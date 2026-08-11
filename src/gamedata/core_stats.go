@@ -5,7 +5,7 @@ import (
 
 	resource "github.com/quasilyte/ebitengine-resource"
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/assets"
 )
 
 type ColonyCoreStats struct {

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/quasilyte/roboden-game/pathing"
+	"github.com/Dizit3/roboden-game/pathing"
 )
 
 func BenchmarkGreedyBFS(b *testing.B) {

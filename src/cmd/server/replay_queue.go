@@ -4,7 +4,7 @@ import (
 	"database/sql"
 	"encoding/json"
 
-	"github.com/quasilyte/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/serverapi"
 )
 
 type replayQueue struct {

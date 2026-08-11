@@ -4,7 +4,7 @@ package assets
 
 import (
 	"bytes"
-	"github.com/quasilyte/roboden-game/httpfetch"
+	"github.com/Dizit3/roboden-game/httpfetch"
 	"io"
 )
 

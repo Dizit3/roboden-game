@@ -17,8 +17,8 @@ import (
 	"time"
 
 	_ "github.com/mattn/go-sqlite3"
-	"github.com/quasilyte/roboden-game/serverapi"
-	"github.com/quasilyte/roboden-game/sqliteutil"
+	"github.com/Dizit3/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/sqliteutil"
 )
 
 // apiServer is something that lives detached from the HTTP request serving

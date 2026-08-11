@@ -11,11 +11,11 @@ import (
 	"github.com/quasilyte/ge"
 	"github.com/quasilyte/ge/xslices"
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/assets"
-	"github.com/quasilyte/roboden-game/controls"
-	"github.com/quasilyte/roboden-game/gameinput"
-	"github.com/quasilyte/roboden-game/steamsdk"
-	"github.com/quasilyte/roboden-game/userdevice"
+	"github.com/Dizit3/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/controls"
+	"github.com/Dizit3/roboden-game/gameinput"
+	"github.com/Dizit3/roboden-game/steamsdk"
+	"github.com/Dizit3/roboden-game/userdevice"
 	"golang.org/x/image/font"
 )
 

@@ -5,10 +5,10 @@ import (
 
 	"github.com/ebitenui/ebitenui/widget"
 	"github.com/quasilyte/ge"
-	"github.com/quasilyte/roboden-game/controls"
-	"github.com/quasilyte/roboden-game/gameinput"
-	"github.com/quasilyte/roboden-game/gameui"
-	"github.com/quasilyte/roboden-game/gameui/eui"
+	"github.com/Dizit3/roboden-game/controls"
+	"github.com/Dizit3/roboden-game/gameinput"
+	"github.com/Dizit3/roboden-game/gameui"
+	"github.com/Dizit3/roboden-game/gameui/eui"
 )
 
 func bindNavListNoWrap(elems []*gameui.NavElem, prevDir, nextDir gameui.NavDir) {

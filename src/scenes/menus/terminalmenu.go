@@ -18,14 +18,14 @@ import (
 	"github.com/quasilyte/ge/xslices"
 	"github.com/quasilyte/gmath"
 	"github.com/quasilyte/gsignal"
-	"github.com/quasilyte/roboden-game/assets"
-	"github.com/quasilyte/roboden-game/contentlock"
-	"github.com/quasilyte/roboden-game/controls"
-	"github.com/quasilyte/roboden-game/gamedata"
-	"github.com/quasilyte/roboden-game/gameui/eui"
-	"github.com/quasilyte/roboden-game/serverapi"
-	"github.com/quasilyte/roboden-game/session"
-	"github.com/quasilyte/roboden-game/steamsdk"
+	"github.com/Dizit3/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/contentlock"
+	"github.com/Dizit3/roboden-game/controls"
+	"github.com/Dizit3/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/gameui/eui"
+	"github.com/Dizit3/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/session"
+	"github.com/Dizit3/roboden-game/steamsdk"
 )
 
 type TerminalMenu struct {

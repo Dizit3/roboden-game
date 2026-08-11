@@ -10,13 +10,13 @@ import (
 	resource "github.com/quasilyte/ebitengine-resource"
 	"github.com/quasilyte/ge"
 	"github.com/quasilyte/gsignal"
-	"github.com/quasilyte/roboden-game/assets"
-	"github.com/quasilyte/roboden-game/gamedata"
-	"github.com/quasilyte/roboden-game/gameinput"
-	"github.com/quasilyte/roboden-game/gameui/eui"
-	"github.com/quasilyte/roboden-game/gtask"
-	"github.com/quasilyte/roboden-game/session"
-	"github.com/quasilyte/roboden-game/steamsdk"
+	"github.com/Dizit3/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/gameinput"
+	"github.com/Dizit3/roboden-game/gameui/eui"
+	"github.com/Dizit3/roboden-game/gtask"
+	"github.com/Dizit3/roboden-game/session"
+	"github.com/Dizit3/roboden-game/steamsdk"
 )
 
 type BootloadController struct {

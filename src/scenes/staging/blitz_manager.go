@@ -3,7 +3,7 @@ package staging
 import (
 	"github.com/quasilyte/ge"
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/gamedata"
 )
 
 type blitzManager struct {

@@ -6,13 +6,13 @@ import (
 	"github.com/ebitenui/ebitenui/widget"
 	"github.com/quasilyte/ge"
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/controls"
-	"github.com/quasilyte/roboden-game/descriptions"
-	"github.com/quasilyte/roboden-game/gamedata"
-	"github.com/quasilyte/roboden-game/gameui"
-	"github.com/quasilyte/roboden-game/gameui/eui"
-	"github.com/quasilyte/roboden-game/session"
-	"github.com/quasilyte/roboden-game/timeutil"
+	"github.com/Dizit3/roboden-game/controls"
+	"github.com/Dizit3/roboden-game/descriptions"
+	"github.com/Dizit3/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/gameui"
+	"github.com/Dizit3/roboden-game/gameui/eui"
+	"github.com/Dizit3/roboden-game/session"
+	"github.com/Dizit3/roboden-game/timeutil"
 )
 
 type SchemaMenuController struct {

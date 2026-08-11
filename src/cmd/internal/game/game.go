@@ -13,16 +13,16 @@ import (
 	"github.com/quasilyte/gdata"
 	"github.com/quasilyte/ge"
 
-	"github.com/quasilyte/roboden-game/assets"
-	"github.com/quasilyte/roboden-game/buildinfo"
-	"github.com/quasilyte/roboden-game/contentlock"
-	"github.com/quasilyte/roboden-game/controls"
-	"github.com/quasilyte/roboden-game/gamedata"
-	"github.com/quasilyte/roboden-game/gameinput"
-	"github.com/quasilyte/roboden-game/scenes/menus"
-	"github.com/quasilyte/roboden-game/serverapi"
-	"github.com/quasilyte/roboden-game/session"
-	"github.com/quasilyte/roboden-game/userdevice"
+	"github.com/Dizit3/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/buildinfo"
+	"github.com/Dizit3/roboden-game/contentlock"
+	"github.com/Dizit3/roboden-game/controls"
+	"github.com/Dizit3/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/gameinput"
+	"github.com/Dizit3/roboden-game/scenes/menus"
+	"github.com/Dizit3/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/session"
+	"github.com/Dizit3/roboden-game/userdevice"
 )
 
 func Main() {
@@ -74,35 +74,26 @@ func Main() {
 	flag.StringVar(&serverAddress, "server", DefaultServerAddr, "leaderboard server address")
 	flag.Parse()
 
-	if runtime.GOARCH != "wasm" {
-		// It's possible to use a localhost server on desktops.
-		// Or alternative leaderboad servers for what it's worth.
-		parsedAddress, err := url.Parse(serverAddress)
-		if err != nil {
-			state.ServerProtocol = "http"
-			state.ServerHost = "127.0.0.1:8080"
-			state.ServerPath = ""
-		} else {
-			if parsedAddress.Scheme == "" {
-				state.ServerProtocol = "http"
-			} else {
-				state.ServerProtocol = parsedAddress.Scheme
-			}
-			state.ServerHost = parsedAddress.Host
-			state.ServerPath = parsedAddress.Path
-		}
-		state.Logf("server proto=%q host=%q path=%q", state.ServerProtocol, state.ServerHost, state.ServerPath)
+	parsedAddress, err := url.Parse(serverAddress)
+	if err != nil {
+		state.ServerProtocol = "http"
+		state.ServerHost = "127.0.0.1:8080"
+		state.ServerPath = ""
 	} else {
+		if parsedAddress.Scheme == "" {
+			state.ServerProtocol = "http"
+		} else {
+			state.ServerProtocol = parsedAddress.Scheme
+		}
+		state.ServerHost = parsedAddress.Host
+		state.ServerPath = parsedAddress.Path
+	}
+	state.Logf("server proto=%q host=%q path=%q", state.ServerProtocol, state.ServerHost, state.ServerPath)
+
+	if runtime.GOARCH == "wasm" {
 		// Force XM tracks when running a web build.
 		// We don't bundle OGG tracks for it.
 		state.Persistent.Settings.XM = true
-	}
-
-	if state.Device.IsMobile() || runtime.GOARCH == "wasm" {
-		// Hardcode the server endpoint for non-desktop targets for now.
-		state.ServerProtocol = "https"
-		state.ServerHost = "quasilyte.tech"
-		state.ServerPath = "/roboden/api"
 	}
 
 	if runtime.GOOS == "android" {

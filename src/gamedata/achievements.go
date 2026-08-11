@@ -2,7 +2,7 @@ package gamedata
 
 import (
 	resource "github.com/quasilyte/ebitengine-resource"
-	"github.com/quasilyte/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/assets"
 )
 
 type Achievement struct {

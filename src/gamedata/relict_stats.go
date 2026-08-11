@@ -2,7 +2,7 @@ package gamedata
 
 import (
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/assets"
 )
 
 var ArtifactsList = []*AgentStats{

@@ -1,6 +1,6 @@
 package staging
 
-import "github.com/quasilyte/roboden-game/pathing"
+import "github.com/Dizit3/roboden-game/pathing"
 
 const (
 	ptagFree    uint8 = 0

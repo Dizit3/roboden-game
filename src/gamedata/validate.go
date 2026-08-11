@@ -6,7 +6,7 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/quasilyte/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/serverapi"
 )
 
 func Validate() {

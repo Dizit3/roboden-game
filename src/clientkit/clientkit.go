@@ -8,9 +8,9 @@ import (
 	"path"
 	"strconv"
 
-	"github.com/quasilyte/roboden-game/httpfetch"
-	"github.com/quasilyte/roboden-game/serverapi"
-	"github.com/quasilyte/roboden-game/session"
+	"github.com/Dizit3/roboden-game/httpfetch"
+	"github.com/Dizit3/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/session"
 )
 
 func GetLeaderboard(state *session.State, season int, gameMode string) (*serverapi.LeaderboardResp, error) {

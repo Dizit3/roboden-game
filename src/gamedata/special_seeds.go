@@ -1,6 +1,6 @@
 package gamedata
 
-import "github.com/quasilyte/roboden-game/serverapi"
+import "github.com/Dizit3/roboden-game/serverapi"
 
 type SeedKind int
 

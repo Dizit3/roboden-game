@@ -7,7 +7,7 @@ import (
 	resource "github.com/quasilyte/ebitengine-resource"
 	"github.com/quasilyte/ge"
 	"github.com/quasilyte/ge/langs"
-	"github.com/quasilyte/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/assets"
 )
 
 func main() {

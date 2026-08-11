@@ -3,10 +3,10 @@ package staging
 import (
 	"github.com/quasilyte/ge/xslices"
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/gamedata"
-	"github.com/quasilyte/roboden-game/gameinput"
-	"github.com/quasilyte/roboden-game/gameui"
-	"github.com/quasilyte/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/gameinput"
+	"github.com/Dizit3/roboden-game/gameui"
+	"github.com/Dizit3/roboden-game/serverapi"
 )
 
 type player interface {

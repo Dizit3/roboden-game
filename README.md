@@ -1,10 +1,8 @@
 ![logo](_metadata/logo.png)
 
-[Roboden is available on Steam!](https://store.steampowered.com/app/2416030/Roboden/)
+MIT-licensed fork of [Roboden](https://github.com/quasilyte/roboden-game) by quasilyte.
 
-[Roboden is available on Google Play!](https://play.google.com/store/apps/details?id=com.quasilyte.roboden)
-
-You can also play this game in your browser on [itch.io](https://quasilyte.itch.io/roboden).
+Original game: [Steam](https://store.steampowered.com/app/2416030/Roboden/) · [Google Play](https://play.google.com/store/apps/details?id=com.quasilyte.roboden) · [itch.io](https://quasilyte.itch.io/roboden)
 
 ## Game Overview
 
@@ -21,17 +19,22 @@ Features:
 * Units combining system for higher tier units
 * About 30 different drones divided into 3 tiers
 * 4 game modes: classic, arena, infinite arena, and reverse
-* [Online, cross-platform leaderboard](https://roboden-game.github.io/leaderboard/)
 * Procedural level generation with extensive customization
 
 If you're playing a browser version of the game, please use Chrome or some other browser that has good wasm support (you may have performance issues in Firefox). If possible, prefer a native build instead; you'll get a smooth 60fps experience this way.
 
 ![screenshot](_metadata/screenshot.png)
 
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
+The original Roboden game and assets remain copyright of their respective authors. This repository contains source code only.
+
 ## How to Run
 
 ```bash
-git clone --depth 1 --recurse-submodules --shallow-submodules https://github.com/quasilyte/roboden-game.git
+git clone --depth 1 --recurse-submodules --shallow-submodules https://github.com/Dizit3/roboden-game.git
 cd roboden-game/src
 go run ./cmd/game --data ../roboden_data
 ```
@@ -69,6 +72,8 @@ make wasm
 ```
 
 After that you can open `_web/index.html` in browser (you'll need to serve the wasm file).
+
+Leaderboard API defaults to `127.0.0.1:8080`. Run the local server with `go run ./cmd/server` or pass `-server` to the game binary.
 
 #### This game is tested on these targets:
 

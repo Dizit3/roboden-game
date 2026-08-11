@@ -2,7 +2,7 @@ package gamedata
 
 import (
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/serverapi"
 )
 
 func CalcDifficultyScore(config serverapi.ReplayLevelConfig, pointsAllocated int) int {

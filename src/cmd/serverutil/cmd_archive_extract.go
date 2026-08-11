@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/quasilyte/roboden-game/sqliteutil"
+	"github.com/Dizit3/roboden-game/sqliteutil"
 )
 
 func cmdArchiveExtract(args []string) error {

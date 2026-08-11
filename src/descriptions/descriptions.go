@@ -8,10 +8,10 @@ import (
 	"time"
 
 	"github.com/quasilyte/ge/langs"
-	"github.com/quasilyte/roboden-game/gamedata"
-	"github.com/quasilyte/roboden-game/serverapi"
-	"github.com/quasilyte/roboden-game/session"
-	"github.com/quasilyte/roboden-game/timeutil"
+	"github.com/Dizit3/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/session"
+	"github.com/Dizit3/roboden-game/timeutil"
 )
 
 func SchemaText(d *langs.Dictionary, id int, schema *gamedata.SavedSchema) string {

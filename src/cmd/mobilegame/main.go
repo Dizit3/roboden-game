@@ -3,7 +3,7 @@
 package mobilegame
 
 import (
-	"github.com/quasilyte/roboden-game/cmd/internal/game"
+	"github.com/Dizit3/roboden-game/cmd/internal/game"
 )
 
 func init() {

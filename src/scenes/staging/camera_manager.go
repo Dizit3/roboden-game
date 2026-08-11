@@ -4,10 +4,10 @@ import (
 	"runtime"
 
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/controls"
-	"github.com/quasilyte/roboden-game/gamedata"
-	"github.com/quasilyte/roboden-game/gameinput"
-	"github.com/quasilyte/roboden-game/viewport"
+	"github.com/Dizit3/roboden-game/controls"
+	"github.com/Dizit3/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/gameinput"
+	"github.com/Dizit3/roboden-game/viewport"
 )
 
 type cameraMode int

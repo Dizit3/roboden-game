@@ -4,7 +4,7 @@ import (
 	"github.com/hajimehoshi/ebiten/v2/text"
 	"github.com/quasilyte/ge"
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/viewport"
+	"github.com/Dizit3/roboden-game/viewport"
 	"golang.org/x/image/font"
 )
 

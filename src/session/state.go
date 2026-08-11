@@ -15,14 +15,14 @@ import (
 	"github.com/quasilyte/ge/xslices"
 	"golang.org/x/image/font"
 
-	"github.com/quasilyte/roboden-game/assets"
-	"github.com/quasilyte/roboden-game/gamedata"
-	"github.com/quasilyte/roboden-game/gameinput"
-	"github.com/quasilyte/roboden-game/gameui/eui"
-	"github.com/quasilyte/roboden-game/scenes"
-	"github.com/quasilyte/roboden-game/serverapi"
-	"github.com/quasilyte/roboden-game/steamsdk"
-	"github.com/quasilyte/roboden-game/userdevice"
+	"github.com/Dizit3/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/gameinput"
+	"github.com/Dizit3/roboden-game/gameui/eui"
+	"github.com/Dizit3/roboden-game/scenes"
+	"github.com/Dizit3/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/steamsdk"
+	"github.com/Dizit3/roboden-game/userdevice"
 )
 
 type State struct {

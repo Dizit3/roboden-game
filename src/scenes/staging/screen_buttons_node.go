@@ -5,8 +5,8 @@ import (
 	"github.com/quasilyte/ge"
 	"github.com/quasilyte/gmath"
 	"github.com/quasilyte/gsignal"
-	"github.com/quasilyte/roboden-game/assets"
-	"github.com/quasilyte/roboden-game/viewport"
+	"github.com/Dizit3/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/viewport"
 )
 
 type screenButtonKind int

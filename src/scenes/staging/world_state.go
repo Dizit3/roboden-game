@@ -10,12 +10,12 @@ import (
 	"github.com/quasilyte/ge/xslices"
 	"github.com/quasilyte/gmath"
 	"github.com/quasilyte/gsignal"
-	"github.com/quasilyte/roboden-game/gamedata"
-	"github.com/quasilyte/roboden-game/pathing"
-	"github.com/quasilyte/roboden-game/serverapi"
-	"github.com/quasilyte/roboden-game/session"
-	"github.com/quasilyte/roboden-game/userdevice"
-	"github.com/quasilyte/roboden-game/viewport"
+	"github.com/Dizit3/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/pathing"
+	"github.com/Dizit3/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/session"
+	"github.com/Dizit3/roboden-game/userdevice"
+	"github.com/Dizit3/roboden-game/viewport"
 	"golang.org/x/image/font"
 )
 

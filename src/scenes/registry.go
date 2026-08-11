@@ -2,7 +2,7 @@ package scenes
 
 import (
 	"github.com/quasilyte/ge"
-	"github.com/quasilyte/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/serverapi"
 )
 
 type Registry struct {

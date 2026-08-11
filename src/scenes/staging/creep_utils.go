@@ -2,8 +2,8 @@ package staging
 
 import (
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/assets"
-	"github.com/quasilyte/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/gamedata"
 )
 
 func sendCreeps(world *worldState, g arenaWaveGroup) gmath.Vec {

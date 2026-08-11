@@ -1,4 +1,4 @@
-module github.com/quasilyte/roboden-game
+module github.com/Dizit3/roboden-game
 
 go 1.21
 

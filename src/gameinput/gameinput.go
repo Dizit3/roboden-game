@@ -8,7 +8,7 @@ import (
 	"github.com/quasilyte/ge/xslices"
 	"github.com/quasilyte/gmath"
 	"github.com/quasilyte/gsignal"
-	"github.com/quasilyte/roboden-game/controls"
+	"github.com/Dizit3/roboden-game/controls"
 )
 
 type WheelScrollStyle int

@@ -2,9 +2,9 @@ package menus
 
 import (
 	"github.com/quasilyte/ge"
-	"github.com/quasilyte/roboden-game/gameinput"
-	"github.com/quasilyte/roboden-game/gameui/eui"
-	"github.com/quasilyte/roboden-game/session"
+	"github.com/Dizit3/roboden-game/gameinput"
+	"github.com/Dizit3/roboden-game/gameui/eui"
+	"github.com/Dizit3/roboden-game/session"
 )
 
 type ControlsPromptController struct {

@@ -5,7 +5,7 @@ import (
 
 	"github.com/quasilyte/ge"
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/viewport"
+	"github.com/Dizit3/roboden-game/viewport"
 )
 
 type rectFlashNode struct {

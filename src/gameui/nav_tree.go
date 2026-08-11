@@ -2,7 +2,7 @@ package gameui
 
 import (
 	"github.com/ebitenui/ebitenui/widget"
-	"github.com/quasilyte/roboden-game/gameui/eui"
+	"github.com/Dizit3/roboden-game/gameui/eui"
 )
 
 type NavDir int

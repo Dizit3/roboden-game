@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/quasilyte/roboden-game/buildinfo"
-	"github.com/quasilyte/roboden-game/gamedata"
-	"github.com/quasilyte/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/buildinfo"
+	"github.com/Dizit3/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/serverapi"
 )
 
 // requestHandler implements the API by handling the requests.

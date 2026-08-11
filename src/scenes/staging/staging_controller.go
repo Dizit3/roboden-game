@@ -17,16 +17,16 @@ import (
 	"github.com/quasilyte/gmath"
 	"github.com/quasilyte/gsignal"
 
-	"github.com/quasilyte/roboden-game/assets"
-	"github.com/quasilyte/roboden-game/controls"
-	"github.com/quasilyte/roboden-game/gamedata"
-	"github.com/quasilyte/roboden-game/gameinput"
-	"github.com/quasilyte/roboden-game/gameui"
-	"github.com/quasilyte/roboden-game/pathing"
-	"github.com/quasilyte/roboden-game/serverapi"
-	"github.com/quasilyte/roboden-game/session"
-	"github.com/quasilyte/roboden-game/timeutil"
-	"github.com/quasilyte/roboden-game/viewport"
+	"github.com/Dizit3/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/controls"
+	"github.com/Dizit3/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/gameinput"
+	"github.com/Dizit3/roboden-game/gameui"
+	"github.com/Dizit3/roboden-game/pathing"
+	"github.com/Dizit3/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/session"
+	"github.com/Dizit3/roboden-game/timeutil"
+	"github.com/Dizit3/roboden-game/viewport"
 )
 
 type weatherState int

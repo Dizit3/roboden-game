@@ -4,7 +4,7 @@ import (
 	"image/color"
 
 	"github.com/quasilyte/ge"
-	"github.com/quasilyte/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/assets"
 )
 
 type beamNode struct {

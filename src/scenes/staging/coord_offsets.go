@@ -2,7 +2,7 @@ package staging
 
 import (
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/pathing"
+	"github.com/Dizit3/roboden-game/pathing"
 )
 
 var comebackProbeOffsets = []gmath.Vec{

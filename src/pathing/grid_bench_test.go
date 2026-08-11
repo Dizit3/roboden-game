@@ -3,7 +3,7 @@ package pathing_test
 import (
 	"testing"
 
-	"github.com/quasilyte/roboden-game/pathing"
+	"github.com/Dizit3/roboden-game/pathing"
 )
 
 func BenchmarkPathgridGetCellValue(b *testing.B) {

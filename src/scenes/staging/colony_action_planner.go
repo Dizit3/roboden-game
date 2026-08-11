@@ -4,7 +4,7 @@ import (
 	"math"
 
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/gamedata"
 )
 
 type colonyActionPlanner struct {

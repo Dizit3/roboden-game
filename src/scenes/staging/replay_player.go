@@ -5,7 +5,7 @@ import (
 	"time"
 
 	"github.com/quasilyte/gmath"
-	"github.com/quasilyte/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/serverapi"
 )
 
 type replayPlayer struct {

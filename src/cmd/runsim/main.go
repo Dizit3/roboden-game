@@ -10,11 +10,11 @@ import (
 
 	"github.com/quasilyte/ge"
 	"github.com/quasilyte/ge/langs"
-	"github.com/quasilyte/roboden-game/assets"
-	"github.com/quasilyte/roboden-game/gamedata"
-	"github.com/quasilyte/roboden-game/runsim"
-	"github.com/quasilyte/roboden-game/scenes/staging"
-	"github.com/quasilyte/roboden-game/serverapi"
+	"github.com/Dizit3/roboden-game/assets"
+	"github.com/Dizit3/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/runsim"
+	"github.com/Dizit3/roboden-game/scenes/staging"
+	"github.com/Dizit3/roboden-game/serverapi"
 )
 
 func main() {

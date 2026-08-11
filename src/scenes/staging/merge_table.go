@@ -1,7 +1,7 @@
 package staging
 
 import (
-	"github.com/quasilyte/roboden-game/gamedata"
+	"github.com/Dizit3/roboden-game/gamedata"
 )
 
 type mergeTableBits uint64
